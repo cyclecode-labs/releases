@@ -2,7 +2,7 @@
 
 **Local-first desktop LLM orchestrator for software engineering — turn an idea into a project you can understand, check, and review.**
 
-CycleCode is a local-first desktop **LLM orchestrator and AI coding agent workspace** for developers and small teams. It coordinates specialized AI roles across the software development lifecycle (Discovery, Vision, PRD, Architecture, Work Items, scoped implementation in Git worktrees, and verification) with explicit human approval gates — so you agree on the design and review bounded code changes before accepting them.
+CycleCode (also written as Cycle Code) is a local-first desktop **LLM orchestrator and AI coding agent workspace** for developers and small teams. It coordinates specialized AI roles across the software development lifecycle (Discovery, Vision, PRD, Architecture, Work Items, scoped implementation in Git worktrees, and verification) with explicit human approval gates — so you agree on the design and review bounded code changes before accepting them.
 
 This is the official release and feedback repository. Application source code is maintained privately.
 

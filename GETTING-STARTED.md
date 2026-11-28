@@ -48,9 +48,11 @@ Prepare the selected Work Item using its agreed inputs, scope and acceptance cri
 
 When execution finishes, inspect the diff, recorded validation results and acceptance criteria. Address failures or uncovered behavior before accepting the candidate. Keep approval before merge/deploy explicit. Acceptance, local Git integration and external delivery are separate steps.
 
-Preview.7 reads GitHub/Jira tasks but does not update remote issues. You can choose Manual or Semi-auto per Work Item; Semi-auto prepares stages up to development and stops at approval gates. Auto is unavailable, and the one-button project build is planned. Follow your repository's normal push, PR and delivery process for external publication. See the [release notes](release-notes/0.1.0-preview.7.md) for boundaries, including guided repair qualification.
+CycleCode reads GitHub/Jira tasks. In preview.8, choose Manual or Semi-auto for a Work Item. Semi-auto prepares the Work Item for development and stops at approval gates. Follow your repository's normal push, PR and delivery process for external publication. Preview.8 adds document-generation recovery and requirement coverage checks. Read its [release notes](release-notes/0.1.0-preview.8.md) for boundaries: API-key plugin secret saving is currently blocked in desktop (CC-GF-201).
 
-Preview.8 preparation adds document-generation recovery and requirement coverage checks. Read its [release notes](release-notes/0.1.0-preview.8.md) before using the candidate: API-key plugin secret saving is currently blocked in desktop (CC-GF-201).
+## Build The Project In Preview.9
+
+In the preview.9 candidate, approve Architecture and review its Run Profiles, then choose **Build the application**. Follow the run through planning, Work Items and the application-start check. If the run pauses, read the reason and resolve the reported input, tool or validation issue. On success, open the application or inspect the local package. Use your own delivery process for remote publication. [Preview.9 release notes](release-notes/0.1.0-preview.9.md)
 
 ## If You Get Stuck
 

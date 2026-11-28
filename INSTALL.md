@@ -31,14 +31,18 @@ Preview updates are manual:
 
 **Settings → Updates** lets you check for releases, choose a channel and control scheduled checks. Preview.6 enables automatic checks by default in all builds while preserving saved preferences. A green icon beside the application logo opens a newer release in your browser. Download and installation remain manual; an announcement can appear before an installer is attached.
 
+### Upgrading To The Preview.9 Candidate
+
+Back up your profile and source repositories before upgrading. Released preview.6, preview.7 and preview.8 profiles can upgrade directly. If you used an intermediate preview.9 development build with the V095–V100 chain, use a new profile. Download the application from the official release when its assets are available. [Preview.9 release notes](release-notes/0.1.0-preview.9.md)
+
 ### Upgrading To Preview.8
 
-Preview.8 is a prepared release candidate; use its application packages only when attached to an official release. Create and verify a profile backup first, and keep it for rollback.
+Preview.8 was published on 2026-11-18. Create and verify a profile backup first, and keep it for rollback.
 
 - Released **preview.7** profiles apply the new migration and retain project data. **Preview.6** can upgrade directly through the retained migration chain. Do not reopen a migrated profile in an older preview.
 - **Preview.5 and older:** open once with preview.6 first, or create a new profile.
 - **Intermediate preview.8 development builds with the former V094–V096 chain:** create a new profile. Their migration history is incompatible with the release squash. Earlier unsupported development profiles remain unsupported; do not rewrite history manually.
-- **Known desktop blocker:** saving API-key plugin secret slots (`anthropic-api`, `openai-api`, `gemini-api`) returns `SECRET_STORE_UNAVAILABLE` (CC-GF-201). CLI-provider paths are separate; no real-provider rerun was performed for this candidate.
+- **Known desktop blocker:** saving API-key plugin secret slots (`anthropic-api`, `openai-api`, `gemini-api`) returns `SECRET_STORE_UNAVAILABLE` (CC-GF-201). CLI-provider paths are separate; no real-provider rerun was performed for this release.
 
 See the [preview.8 release notes](release-notes/0.1.0-preview.8.md) for scope and qualification limits. Updates remain manual.
 

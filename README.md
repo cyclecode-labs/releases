@@ -8,11 +8,13 @@ This is the official release and feedback repository. Application source code is
 
 [Tool overview](https://vedacarrier.com/en/tools/cyclecode) · [Project space and development log](https://vedacarrier.com/en/projects/cycle-code)
 
-**Latest published preview: 0.1.0-preview.7.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases) · [Release notes](release-notes/0.1.0-preview.7.md) · [First project walkthrough](GETTING-STARTED.md)
+**Latest published preview: 0.1.0-preview.8.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases) · [Release notes](release-notes/0.1.0-preview.8.md) · [First project walkthrough](GETTING-STARTED.md)
 
 Experimental preview; the complete workflow is still being qualified. Check the release's attached application assets for platform availability. Windows builds may be unsigned; read the [installation notes](INSTALL.md) before running them.
 
-**Next candidate: 0.1.0-preview.8.** [Prepared release notes](release-notes/0.1.0-preview.8.md) cover document recovery, requirement coverage and known limitations, including blocked API-key plugin setup. Preparation does not mean the application assets have been published.
+Preview.8 improves document recovery and requirement coverage. Its [release notes](release-notes/0.1.0-preview.8.md) list known limitations, including blocked API-key plugin setup (CC-GF-201).
+
+**Preview.9 candidate.** After Architecture approval, CycleCode can run the project through implementation and checks to a local package. [Preview.9 release notes](release-notes/0.1.0-preview.9.md)
 
 ## From Idea To Reviewed Change
 
@@ -28,7 +30,7 @@ For example, start with “a shared checklist for a small team.” Clarify the u
 - **Review bounded changes.** Explicit approval gates and Git worktrees let you inspect the proposed scope and resulting diff before accepting a candidate.
 - **Check results against the project.** Versioned Run Profiles define project commands; approved project test profiles become mandatory checks for newly prepared development and repair candidates. A manual Run/Test result is separate from Work Item acceptance evidence.
 
-Start with an idea, or bring an existing repository for analysis and backlog preparation before authorizing scoped changes. Preview.7 adds approval-gated Semi-auto task preparation, a shared document viewer, an Architecture module map, and prototype element editing with automatic checks. See the [release notes](release-notes/0.1.0-preview.7.md) for boundaries and qualification limits. GitHub/Jira task intake reads remote tasks; it does not update remote issues. Auto for individual Work Items remains disabled; the one-button project build is planned.
+Start with an idea, or bring an existing repository for analysis and backlog preparation before authorizing scoped changes. Preview.7 adds approval-gated Semi-auto task preparation, a shared document viewer, an Architecture module map, and prototype element editing with automatic checks. See the [release notes](release-notes/0.1.0-preview.7.md) for boundaries and qualification limits. GitHub/Jira task intake reads remote tasks. Preview.8 supports Manual and Semi-auto Work Item execution.
 
 ## Get Started
 

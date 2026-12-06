@@ -31,9 +31,13 @@ Preview updates are manual:
 
 **Settings → Updates** lets you check for releases, choose a channel and control scheduled checks. Preview.6 enables automatic checks by default in all builds while preserving saved preferences. A green icon beside the application logo opens a newer release in your browser. Download and installation remain manual; an announcement can appear before an installer is attached.
 
-### Upgrading To The Preview.9 Candidate
+### Upgrading To Preview.10
 
-Back up your profile and source repositories before upgrading. Released preview.6, preview.7 and preview.8 profiles can upgrade directly. If you used an intermediate preview.9 development build with the V095–V100 chain, use a new profile. Download the application from the official release when its assets are available. [Preview.9 release notes](release-notes/0.1.0-preview.9.md)
+Create and verify a profile backup, and back up your source repositories separately. Released preview.6 through preview.9 profiles can upgrade directly. If you used an intermediate preview.10 development build with the earlier schema 96–101 migration history, create a new profile and retain the old one for reference. Keep your backup for rollback. [Preview.10 release notes](release-notes/0.1.0-preview.10.md)
+
+### Upgrading To Preview.9
+
+Back up your profile and source repositories before upgrading. Released preview.6, preview.7 and preview.8 profiles can upgrade directly. If you used an intermediate preview.9 development build with the V095–V100 chain, use a new profile. Download the application from the [official preview.9 release](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.9). [Preview.9 release notes](release-notes/0.1.0-preview.9.md)
 
 ### Upgrading To Preview.8
 

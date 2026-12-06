@@ -48,11 +48,13 @@ Prepare the selected Work Item using its agreed inputs, scope and acceptance cri
 
 When execution finishes, inspect the diff, recorded validation results and acceptance criteria. Address failures or uncovered behavior before accepting the candidate. Keep approval before merge/deploy explicit. Acceptance, local Git integration and external delivery are separate steps.
 
-CycleCode reads GitHub/Jira tasks. In preview.8, choose Manual or Semi-auto for a Work Item. Semi-auto prepares the Work Item for development and stops at approval gates. Follow your repository's normal push, PR and delivery process for external publication. Preview.8 adds document-generation recovery and requirement coverage checks. Read its [release notes](release-notes/0.1.0-preview.8.md) for boundaries: API-key plugin secret saving is currently blocked in desktop (CC-GF-201).
+CycleCode reads GitHub/Jira tasks. You can also run a single Work Item in Auto mode. Follow your repository's normal push, PR and delivery process for external publication. [Preview.9 release notes](release-notes/0.1.0-preview.9.md)
 
-## Build The Project In Preview.9
+## Start An Auto Build From Chat In Preview.10
 
-In the preview.9 candidate, approve Architecture and review its Run Profiles, then choose **Build the application**. Follow the run through planning, Work Items and the application-start check. If the run pauses, read the reason and resolve the reported input, tool or validation issue. On success, open the application or inspect the local package. Use your own delivery process for remote publication. [Preview.9 release notes](release-notes/0.1.0-preview.9.md)
+In Discovery or a Project Manager chat, ask CycleCode to take your idea into work. You can also select **Take into work** on your latest message. Choose **Auto** to start a run for that idea or **Manual** to follow the review steps above. Select a project type if asked.
+
+Follow the run and respond if it pauses. The Agent Product Owner can answer questions within the run when it has a configured connection. When the run finishes, review its report in the chat. If an approved Build profile was available and the package was created, the report includes a **Release package** link. You can also start from approved Architecture with **Build the application**. [Preview.10 release notes](release-notes/0.1.0-preview.10.md)
 
 ## If You Get Stuck
 

@@ -6,7 +6,7 @@ CycleCode (also written as Cycle Code) is a local-first desktop **LLM orchestrat
 
 This is the official release and feedback repository. Application source code is maintained privately.
 
-[Tool overview](https://vedacarrier.com/en/tools/cyclecode) · [Project space and development log](https://vedacarrier.com/en/projects/cycle-code)
+[Tool overview](https://vedacarrier.com/en/tools/cyclecode?utm_campaign=vc-first-run-en-github&utm_source=github&utm_medium=referral) · [Project space and development log](https://vedacarrier.com/en/projects/cycle-code)
 
 **Latest published preview: 0.1.0-preview.10.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.10) · [Release notes](release-notes/0.1.0-preview.10.md) · [First project walkthrough](GETTING-STARTED.md)
 

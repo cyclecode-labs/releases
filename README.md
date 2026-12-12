@@ -8,13 +8,15 @@ This is the official release and feedback repository. Application source code is
 
 [Tool overview](https://vedacarrier.com/en/tools/cyclecode?utm_campaign=vc-first-run-en-github&utm_source=github&utm_medium=referral) · [Project space and development log](https://vedacarrier.com/en/projects/cycle-code)
 
-**Latest published preview: 0.1.0-preview.10.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.10) · [Release notes](release-notes/0.1.0-preview.10.md) · [First project walkthrough](GETTING-STARTED.md)
+**Latest published preview: 0.1.0-preview.11.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.11) · [Release notes](release-notes/0.1.0-preview.11.md) · [First project walkthrough](GETTING-STARTED.md)
 
-Experimental preview; the complete workflow is still being qualified. Check the release's attached application assets for platform availability. Windows builds may be unsigned; read the [installation notes](INSTALL.md) before running them.
+Experimental preview; the complete workflow is still being qualified. Builds are attached for Windows x64 and macOS. Read the [installation notes](INSTALL.md) before running a build.
 
-**Preview.11 candidate.** Auto saves manual checks for acceptance and starts code repairs only after an automated check fails. [Preview.11 release notes](release-notes/0.1.0-preview.11.md)
+The Windows builds are unsigned. Windows shows an unknown-publisher warning when you start them. Compare your download with the release's `SHA256SUMS` file: this shows the file is intact, but it does not prove who published it. If Smart App Control or your organization's policy blocks unsigned applications, the build cannot be installed on that computer. Do not switch a protection off to run it.
 
-**New in preview.10.** Take an idea into work from chat and choose Manual or Auto. Auto can prepare the product documents and build a local package.
+**New in preview.11.** Auto puts manual checks on your checklist at acceptance and starts a code repair only after an automated check fails.
+
+**Since preview.10.** Take an idea into work from chat and choose Manual or Auto. Auto can prepare the product documents and build a local package.
 
 ## From Idea To Reviewed Change
 
@@ -30,12 +32,14 @@ For example, start with “a shared checklist for a small team.” Clarify the u
 - **Review bounded changes.** Explicit approval gates and Git worktrees let you inspect the proposed scope and resulting diff before accepting a candidate.
 - **Check results against the project.** Versioned Run Profiles define project commands; approved project test profiles become mandatory checks for newly prepared development and repair candidates. A manual Run/Test result is separate from Work Item acceptance evidence.
 
-Start with an idea, or bring an existing repository for analysis and backlog preparation before authorizing scoped changes. Preview.7 adds approval-gated Semi-auto task preparation, a shared document viewer, an Architecture module map, and prototype element editing with automatic checks. See the [release notes](release-notes/0.1.0-preview.7.md) for boundaries and qualification limits. GitHub/Jira task intake reads remote tasks. Preview.8 supports Manual and Semi-auto Work Item execution.
+Start with an idea, or bring an existing repository for analysis and backlog preparation before authorizing scoped changes. Work Items run in Manual, Semi-auto or Auto mode. GitHub/Jira task intake reads remote tasks.
+
+The initial supported stacks are React/Next.js and Java/Spring. PHP and Python projects are not supported. The result is a local release package: CycleCode does not deploy it, and Git push and pull requests stay your action.
 
 ## Get Started
 
-1. [Install the application](INSTALL.md) from the official release assets. The desktop package includes its Java runtime. Install Git for repository operations and the build tools your project needs.
-2. In the setup wizard, add and check an AI connection, then assign it to roles. You can start with one checked connection; advanced role settings and external MCP servers can wait.
+1. [Install the application](INSTALL.md) from the official release assets. The desktop package includes its Java runtime. Install Git and the build tools your project needs (for example Node.js/npm, or a JDK with Maven) separately.
+2. Install an AI coding tool such as Claude Code and sign in with your own account, or use a provider API key. In the setup wizard, add and check that connection, then assign it to roles. You can start with one checked connection; advanced role settings and external MCP servers can wait.
 3. From Home, choose **Create project**, enter a name and a short idea, then continue in Discovery. Aim first for a useful, saved product draft; implementation follows the applicable approval gates.
 
 Follow the [first project walkthrough](GETTING-STARTED.md) for an example idea, the path to a checked Work Item, and help with common setup blockers. Provider accounts, CLI tools/authentication and project build tools depend on your choices. Model/API and other third-party charges are separate.
@@ -44,7 +48,7 @@ Follow the [first project walkthrough](GETTING-STARTED.md) for an example idea, 
 
 Project state and artifacts are stored locally. External AI providers can receive project context according to your configuration. [Data and backups](DATA-AND-PRIVACY.md) explains storage, backup contents and restore limits.
 
-Updates are installed manually. [Upgrade instructions](INSTALL.md#updates) cover backups, update checks and supported profile upgrades.
+Updates are installed manually; unsigned builds are not installed automatically. [Upgrade instructions](INSTALL.md#updates) cover backups, update checks and supported profile upgrades.
 
 The base edition is free for personal and commercial use under [LICENSE.txt](LICENSE.txt). Paid capabilities have separate terms; this README does not announce a paid feature list or promise future pricing. Read the [preview terms](PREVIEW-TERMS.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt), with [license evidence](THIRD-PARTY-LICENSE-EVIDENCE.zip). Sharing official download links is welcome; republishing installers requires separate permission, subject to applicable law and third-party licenses.
 

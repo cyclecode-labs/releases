@@ -8,11 +8,13 @@ This is the official release and feedback repository. Application source code is
 
 [Tool overview](https://vedacarrier.com/en/tools/cyclecode) · [Project space and development log](https://vedacarrier.com/en/projects/cycle-code)
 
-**Latest published preview: 0.1.0-preview.9.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.9) · [Release notes](release-notes/0.1.0-preview.9.md) · [First project walkthrough](GETTING-STARTED.md)
+**Latest published preview: 0.1.0-preview.10.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.10) · [Release notes](release-notes/0.1.0-preview.10.md) · [First project walkthrough](GETTING-STARTED.md)
 
 Experimental preview; the complete workflow is still being qualified. Check the release's attached application assets for platform availability. Windows builds may be unsigned; read the [installation notes](INSTALL.md) before running them.
 
-**Preview.10 candidate.** Take an idea into work from chat and choose Manual or Auto. Auto can prepare the product documents and build a local package. [Preview.10 release notes](release-notes/0.1.0-preview.10.md)
+**Preview.11 candidate.** Auto saves manual checks for acceptance and starts code repairs only after an automated check fails. [Preview.11 release notes](release-notes/0.1.0-preview.11.md)
+
+**New in preview.10.** Take an idea into work from chat and choose Manual or Auto. Auto can prepare the product documents and build a local package.
 
 ## From Idea To Reviewed Change
 

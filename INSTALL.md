@@ -31,6 +31,12 @@ Preview updates are manual:
 
 **Settings → Updates** lets you check for releases, choose a channel and control scheduled checks. Preview.6 enables automatic checks by default in all builds while preserving saved preferences. A green icon beside the application logo opens a newer release in your browser. Download and installation remain manual; an announcement can appear before an installer is attached.
 
+### Upgrading To Preview.11
+
+Back up and verify your profile before upgrading. Back up your repositories separately. Released preview.6 through preview.10 profiles can upgrade directly. For preview.5 or earlier, open the profile in preview.6 first or start a new one.
+
+If an intermediate preview.11 development build already migrated your profile using the earlier migration history (including schema 98), create a new profile and retain the old one for reference. To roll back, use your pre-upgrade backup. [Preview.11 release notes](release-notes/0.1.0-preview.11.md)
+
 ### Upgrading To Preview.10
 
 Create and verify a profile backup, and back up your source repositories separately. Released preview.6 through preview.9 profiles can upgrade directly. If you used an intermediate preview.10 development build with the earlier schema 96–101 migration history, create a new profile and retain the old one for reference. Keep your backup for rollback. [Preview.10 release notes](release-notes/0.1.0-preview.10.md)

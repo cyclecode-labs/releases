@@ -14,6 +14,16 @@ Experimental preview; the complete workflow is still being qualified. Builds are
 
 The Windows builds are unsigned. Windows shows an unknown-publisher warning when you start them. Compare your download with the release's `SHA256SUMS` file: this shows the file is intact, but it does not prove who published it. If Smart App Control or your organization's policy blocks unsigned applications, the build cannot be installed on that computer. Do not switch a protection off to run it.
 
+### Try one small task
+
+1. **Choose a build.** Windows x64 offers an installer and a portable executable. On macOS, choose arm64 for Apple silicon or x64 for Intel. The [installation guide](INSTALL.md) currently covers Windows. Check the [release assets](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.11) for your package and checksums.
+2. **Connect one AI provider.** Use an account you already have. Provider charges may apply. Check the connection and use **Assign to unconfigured roles**. Git and the build tools for your stack are separate prerequisites for implementation.
+3. **Create a practice project.** Choose **Create project** and a new folder. Try this brief in Discovery:
+
+> Design a React checklist. When there are no tasks, show “No tasks yet” and an “Add task” button. Keep tasks in memory. Leave accounts and remote storage out of scope. Save a draft for review.
+
+Read the draft before approving it. Does it keep data in memory? Does it tell you what happens after the first task is added? Continue with the [first project walkthrough](GETTING-STARTED.md) to plan, implement and review a change.
+
 **New in preview.11.** Auto puts manual checks on your checklist at acceptance and starts a code repair only after an automated check fails.
 
 **Since preview.10.** Take an idea into work from chat and choose Manual or Auto. Auto can prepare the product documents and build a local package.

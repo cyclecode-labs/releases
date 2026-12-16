@@ -8,15 +8,15 @@ This is the official release and feedback repository. Application source code is
 
 [Tool overview](https://vedacarrier.com/en/tools/cyclecode?utm_campaign=vc-first-run-en-github&utm_source=github&utm_medium=referral) · [Project space and development log](https://vedacarrier.com/en/projects/cycle-code)
 
-**Latest published preview: 0.1.0-preview.11.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.11) · [Release notes](release-notes/0.1.0-preview.11.md) · [First project walkthrough](GETTING-STARTED.md)
+**Latest published preview: 0.1.0-preview.12.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.12) · [Release notes](release-notes/0.1.0-preview.12.md) · [First project walkthrough](GETTING-STARTED.md)
 
-Experimental preview; the complete workflow is still being qualified. Builds are attached for Windows x64 and macOS. Read the [installation notes](INSTALL.md) before running a build.
+Experimental preview; the complete workflow is still being qualified. Preview.12 builds are attached for Windows x64. Its macOS builds are not attached yet; the latest macOS builds are in [preview.11](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.11). Read the [installation notes](INSTALL.md) before running a build.
 
 The Windows builds are unsigned. Windows shows an unknown-publisher warning when you start them. Compare your download with the release's `SHA256SUMS` file: this shows the file is intact, but it does not prove who published it. If Smart App Control or your organization's policy blocks unsigned applications, the build cannot be installed on that computer. Do not switch a protection off to run it.
 
 ### Try one small task
 
-1. **Choose a build.** Windows x64 offers an installer and a portable executable. On macOS, choose arm64 for Apple silicon or x64 for Intel. The [installation guide](INSTALL.md) currently covers Windows. Check the [release assets](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.11) for your package and checksums.
+1. **Choose a build.** Windows x64 offers an installer and a portable executable. On macOS, choose arm64 for Apple silicon or x64 for Intel. The [installation guide](INSTALL.md) currently covers Windows. Check the [release assets](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.12) for your package and checksums.
 2. **Connect one AI provider.** Use an account you already have. Provider charges may apply. Check the connection and use **Assign to unconfigured roles**. Git and the build tools for your stack are separate prerequisites for implementation.
 3. **Create a practice project.** Choose **Create project** and a new folder. Try this brief in Discovery:
 
@@ -24,9 +24,9 @@ The Windows builds are unsigned. Windows shows an unknown-publisher warning when
 
 Read the draft before approving it. Does it keep data in memory? Does it tell you what happens after the first task is added? Continue with the [first project walkthrough](GETTING-STARTED.md) to plan, implement and review a change.
 
-**New in preview.11.** Auto puts manual checks on your checklist at acceptance and starts a code repair only after an automated check fails.
+**New in preview.12.** Screens, questions and messages use plainer words and show fewer internal codes. **Continue automatically** lets Auto pick up a project you already started and carry it through to a package.
 
-**Since preview.10.** Take an idea into work from chat and choose Manual or Auto. Auto can prepare the product documents and build a local package.
+**Since preview.11.** Auto puts manual checks on your checklist at acceptance and starts a code repair only after an automated check fails.
 
 ## From Idea To Reviewed Change
 
@@ -49,7 +49,7 @@ The initial supported stacks are React/Next.js and Java/Spring. PHP and Python p
 ## Get Started
 
 1. [Install the application](INSTALL.md) from the official release assets. The desktop package includes its Java runtime. Install Git and the build tools your project needs (for example Node.js/npm, or a JDK with Maven) separately.
-2. Install an AI coding tool such as Claude Code and sign in with your own account, or use a provider API key. In the setup wizard, add and check that connection, then assign it to roles. You can start with one checked connection; advanced role settings and external MCP servers can wait.
+2. Install an AI coding tool such as Claude Code and sign in with your own account. In the setup wizard, add and check that connection. One checked connection is enough: roles without their own connection use it. Advanced role settings and external MCP servers can wait.
 3. From Home, choose **Create project**, enter a name and a short idea, then continue in Discovery. Aim first for a useful, saved product draft; implementation follows the applicable approval gates.
 
 Follow the [first project walkthrough](GETTING-STARTED.md) for an example idea, the path to a checked Work Item, and help with common setup blockers. Provider accounts, CLI tools/authentication and project build tools depend on your choices. Model/API and other third-party charges are separate.

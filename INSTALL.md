@@ -6,7 +6,7 @@
 
 - These installation steps target Windows x64. Check the selected release for exact requirements and attached packages; availability on other platforms depends on that release.
 - The desktop package is designed to include its Java runtime. A separate Java installation is not required for the application itself.
-- Install Git separately for repository operations. Project builds need their own tools, such as Node.js/npm or JDK/Maven. The bundled application runtime does not replace them.
+- Install Git separately for repository operations. Project builds need their own tools, such as Node.js/npm or JDK/Maven. The bundled application runtime does not replace them. CycleCode does not install them for you; it tells you which ones are missing (see [When a tool or Git is missing](#when-a-tool-or-git-is-missing)).
 - AI features require a configured provider. Accounts, credentials, network access and local model setup depend on your provider. Coding-agent integrations may also require separately installed CLI tools and authentication.
 
 ## Windows Installation
@@ -21,6 +21,26 @@ GitHub's automatically generated **Source code** archives contain this release r
 
 The application shows the full terms on first launch and requests acceptance again when bundled terms change. Declining closes the application before its backend starts.
 
+## When A Tool Or Git Is Missing
+
+A web application needs Node.js (npm comes with it). A Java application needs Java and Maven. Every project needs Git before its code is built. Writing the documents, from Discovery to the Plan, needs none of them.
+
+**In setup.** The step **Build tools** shows Node.js and npm, Java and Maven, and Git, each as allowed, found or not installed. For anything missing it names the official download page. If you are not sure which one you need, install Node.js. After installing, allow the tools in this step or later in **Settings → Development tools**; Git needs no allowing. When you return to the window, the step looks again. **Not now** goes on without allowing anything.
+
+**While Git is missing,** the window shows "Git not found" with a link to the Git download page. The notice goes away by itself after you install Git.
+
+**In an Auto run,** CycleCode writes the documents first. Before the first task it pauses once and says in one sentence what is not installed or not yet allowed, where to download it, and which button to press. It names only what your project needs. Then:
+
+1. Install what the sentence names. Use the standard installer, or for Maven, which has no installer, unpack it into `Program Files` or your user folder.
+2. Allow the tools in **Settings → Development tools**.
+3. Choose **Continue**. The same run goes on. You do not need to restart CycleCode.
+
+If a check of a task could not run because a tool was missing, the task page says what is missing and offers **Check again**. Press it after installing and allowing the tool.
+
+**Git and your project folder.** Once Git is installed, a project folder that CycleCode created becomes a Git project by itself. For a folder you chose yourself, use **Initialize Git** in Project settings and then choose **Continue**.
+
+If CycleCode does not find a tool you installed in an unusual place, add it with **Add manually** in **Settings → Development tools**.
+
 ## Updates
 
 Preview updates are manual:
@@ -30,6 +50,14 @@ Preview updates are manual:
 3. Follow that release's upgrade instructions. Preserve the backup if rollback may be needed; restore requires a compatible schema.
 
 **Settings → Updates** lets you check for releases, choose a channel and control scheduled checks. Preview.6 enables automatic checks by default in all builds while preserving saved preferences. A green icon beside the application logo opens a newer release in your browser. Download and installation remain manual; an announcement can appear before an installer is attached.
+
+### Upgrading To Preview.13
+
+Back up and verify your profile before upgrading. Back up your repositories separately. Released preview.6 through preview.12 profiles can upgrade directly; preview.13 does not change the stored data format. For preview.5 or earlier, open the profile in preview.6 first or start a new one.
+
+Let any automatic run finish and close CycleCode before you run the installer.
+
+If an intermediate preview.11 development build migrated your profile using the earlier schema 98, create a new profile and retain the old one for reference. Profiles from preview.13 development builds can upgrade. To roll back, use your pre-upgrade backup. [Preview.13 release notes](release-notes/0.1.0-preview.13.md)
 
 ### Upgrading To Preview.12
 

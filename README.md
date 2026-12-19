@@ -8,9 +8,9 @@ This is the official release and feedback repository. Application source code is
 
 [Tool overview](https://vedacarrier.com/en/tools/cyclecode?utm_campaign=vc-first-run-en-github&utm_source=github&utm_medium=referral) · [Project space and development log](https://vedacarrier.com/en/projects/cycle-code)
 
-**Latest published preview: 0.1.0-preview.12.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.12) · [Release notes](release-notes/0.1.0-preview.12.md) · [First project walkthrough](GETTING-STARTED.md)
+**Latest published preview: 0.1.0-preview.13.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.13) · [Release notes](release-notes/0.1.0-preview.13.md) · [First project walkthrough](GETTING-STARTED.md)
 
-Preview.12 includes Windows x64 builds and macOS builds for Apple silicon. Check the [release assets](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.12) for available formats. Read the [installation notes](INSTALL.md) before running a Windows build.
+Preview.13 builds are attached for Windows x64. Its macOS builds are not attached yet; the latest macOS builds are in [preview.12](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.12). Read the [installation notes](INSTALL.md) before running a Windows build.
 
 The Windows builds are unsigned. Windows shows an unknown-publisher warning when you start them. Compare your download with the release's `SHA256SUMS` file: this shows the file is intact, but it does not prove who published it. If Smart App Control or your organization's policy blocks unsigned applications, the build cannot be installed on that computer. Do not switch a protection off to run it.
 
@@ -24,9 +24,9 @@ The Windows builds are unsigned. Windows shows an unknown-publisher warning when
 
 Read the draft before approving it. Does it keep data in memory? Does it tell you what happens after the first task is added? Continue with the [first project walkthrough](GETTING-STARTED.md) to plan, implement and review a change.
 
-**New in preview.12.** Screens, questions and messages use plainer words and show fewer internal codes. **Continue automatically** lets Auto pick up a project you already started and carry it through to a package.
+**New in preview.13.** Before the first prototype, Auto asks how your product should look; one click leaves it to the designer. Auto corrects a start command that does not work, and when Node.js, Java or Git is missing it says what to install and from where, then continues the same run after you install it. Setup asks to allow the build tools, and CycleCode builds the Project bootstrap tasks it adds by itself.
 
-**Since preview.11.** Auto puts manual checks on your checklist at acceptance and starts a code repair only after an automated check fails.
+**Since preview.12.** Screens, questions and messages use plainer words and show fewer internal codes. **Continue automatically** lets Auto pick up a project you already started and carry it through to a package.
 
 ## From Idea To Reviewed Change
 
@@ -48,7 +48,7 @@ The initial supported stacks are React/Next.js and Java/Spring. PHP and Python p
 
 ## Get Started
 
-1. [Install the application](INSTALL.md) from the official release assets. The desktop package includes its Java runtime. Install Git and the build tools your project needs (for example Node.js/npm, or a JDK with Maven) separately.
+1. [Install the application](INSTALL.md) from the official release assets. The desktop package includes its Java runtime. Install Git and the build tools your project needs (for example Node.js/npm, or a JDK with Maven) separately. If one is missing, CycleCode [tells you which one and where to get it](INSTALL.md#when-a-tool-or-git-is-missing).
 2. Install an AI coding tool such as Claude Code and sign in with your own account. In the setup wizard, add and check that connection. One checked connection is enough: roles without their own connection use it. Advanced role settings and external MCP servers can wait.
 3. From Home, choose **Create project**, enter a name and a short idea, then continue in Discovery. Aim first for a useful, saved product draft; implementation follows the applicable approval gates.
 

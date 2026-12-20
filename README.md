@@ -64,6 +64,16 @@ The base edition is free for personal and commercial use under [LICENSE.txt](LIC
 
 ## Engineering Notes
 
+**Why did we reject this fix?** When switching coding agents, leave the next session a short decision record in the task. For example, if an order request times out:
+
+- **Decision** — Retry reads automatically. Do not retry order creation.
+- **Reason** — The server may have created the order before the response timed out. A second request could create a duplicate.
+- **Revisit when** — The API supports idempotency keys and a test confirms that two attempts with the same key create exactly one order.
+
+[From Jira to My Own AI Software Factory](https://vedacarrier.com/en/knowledge/ai-automation/from-jira-to-ai-software-factory?utm_source=github&utm_medium=referral&utm_campaign=vc-decision-en-github) explains which checks I moved from tickets and prompts into CycleCode.
+
+### More engineering notes
+
 - [Inside CycleCode 0.1.0-preview.7](https://vedacarrier.com/en/projects/cycle-code/inside-cyclecode-0-1-0-preview-7) — the JSON workflow engine, Semi-auto task preparation, and lessons from real agent failures.
 - [Why AI Coding Agents Need Modular Architecture, Scope Rules, and Start Checks](https://vedacarrier.com/en/knowledge/software-engineering/modular-architecture-and-scope-for-ai-agents) — explicit module dependencies, coupled file scopes, and application-start checks.
 

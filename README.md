@@ -8,25 +8,23 @@ This is the official release and feedback repository. Application source code is
 
 [Tool overview](https://vedacarrier.com/en/tools/cyclecode?utm_campaign=vc-first-run-en-github&utm_source=github&utm_medium=referral) · [Project space and development log](https://vedacarrier.com/en/projects/cycle-code)
 
-**Latest published preview: 0.1.0-preview.13.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.13) · [Release notes](release-notes/0.1.0-preview.13.md) · [First project walkthrough](GETTING-STARTED.md)
+**Latest release: 0.1.0.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0) · [Release notes](release-notes/0.1.0.md) · [First project walkthrough](GETTING-STARTED.md)
 
-Preview.13 includes Windows x64 builds and macOS builds for Apple silicon and Intel. Check the [release assets](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.13) for available formats. Read the [installation notes](INSTALL.md) before running a Windows build.
+0.1.0 is the first release that is not a preview. It has Windows x64 builds. macOS files are not available yet and are planned for later; until then, the latest version for macOS is [0.1.0-preview.13](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.13). Read the [installation notes](INSTALL.md) before running a Windows build.
 
 The Windows builds are unsigned. Windows shows an unknown-publisher warning when you start them. Compare your download with the release's `SHA256SUMS` file: this shows the file is intact, but it does not prove who published it. If Smart App Control or your organization's policy blocks unsigned applications, the build cannot be installed on that computer. Do not switch a protection off to run it.
 
 ### Try one small task
 
-1. **Choose a build.** Windows x64 offers an installer and a portable executable. On macOS, choose the DMG or ZIP marked `arm64` for Apple silicon. For Intel Macs, look for a file marked `mac-x64`.
-2. **Connect one AI provider.** Use an account you already have. Provider charges may apply. Check the connection and use **Assign to unconfigured roles**. Git and the build tools for your stack are separate prerequisites for implementation.
-3. **Create a practice project.** Choose **Create project** and a new folder. Try this brief in Discovery:
+1. **Choose a build.** Windows x64 offers an installer and a portable executable. On macOS, use 0.1.0-preview.13 for now and choose the DMG or ZIP marked `arm64` for Apple silicon. For Intel Macs, look for a file marked `mac-x64`.
+2. **Connect one AI provider.** Use an account you already have. Provider charges may apply. Check the connection; roles without their own connection use it. Git and the build tools for your stack are separate prerequisites for implementation.
+3. **Create a practice project.** Choose **Create project** and a new folder. Try this brief on the **Idea** page:
 
 > Design a React checklist. When there are no tasks, show “No tasks yet” and an “Add task” button. Keep tasks in memory. Leave accounts and remote storage out of scope. Save a draft for review.
 
 Read the draft before approving it. Does it keep data in memory? Does it tell you what happens after the first task is added? Continue with the [first project walkthrough](GETTING-STARTED.md) to plan, implement and review a change.
 
-**New in preview.13.** Before the first prototype, Auto asks how your product should look; one click leaves it to the designer. Auto corrects a start command that does not work, and when Node.js, Java or Git is missing it says what to install and from where, then continues the same run after you install it. Setup asks to allow the build tools, and CycleCode builds the Project bootstrap tasks it adds by itself.
-
-**Since preview.12.** Screens, questions and messages use plainer words and show fewer internal codes. **Continue automatically** lets Auto pick up a project you already started and carry it through to a package.
+**New in 0.1.0.** The project menu has three entries: **Idea**, **Approvals** and **Result**. CycleCode asks the open questions of your product description, and in Auto it answers them itself and lists the answers. An interrupted development goes on with one **Continue**, and a finished result that waits for your acceptance is kept when you stop a run. Before you get the package, CycleCode starts the whole application.
 
 ## From Idea To Reviewed Change
 
@@ -44,7 +42,7 @@ For example, start with “a shared checklist for a small team.” Clarify the u
 
 Start with an idea, or bring an existing repository for analysis and backlog preparation before authorizing scoped changes. Work Items run in Manual, Semi-auto or Auto mode. GitHub/Jira task intake reads remote tasks.
 
-The initial supported stacks are React/Next.js and Java/Spring. PHP and Python projects are not supported. The result is a local release package: CycleCode does not deploy it, and Git push and pull requests stay your action.
+The initial supported stacks are React/Next.js and Java/Spring. Small PHP and Python ideas reached a package in our tests, but these stacks are not supported. The result is a local release package: CycleCode does not deploy it, and Git push and pull requests stay your action.
 
 ## Get Started
 
@@ -60,7 +58,7 @@ Project state and artifacts are stored locally. External AI providers can receiv
 
 Updates are installed manually; unsigned builds are not installed automatically. [Upgrade instructions](INSTALL.md#updates) cover backups, update checks and supported profile upgrades.
 
-The base edition is free for personal and commercial use under [LICENSE.txt](LICENSE.txt). Paid capabilities have separate terms; this README does not announce a paid feature list or promise future pricing. Read the [preview terms](PREVIEW-TERMS.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt), with [license evidence](THIRD-PARTY-LICENSE-EVIDENCE.zip). Sharing official download links is welcome; republishing installers requires separate permission, subject to applicable law and third-party licenses.
+The base edition is free for personal and commercial use under [LICENSE.txt](LICENSE.txt). Paid capabilities have separate terms; this README does not announce a paid feature list or promise future pricing. Read the [distribution terms](PREVIEW-TERMS.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt), with [license evidence](THIRD-PARTY-LICENSE-EVIDENCE.zip). Sharing official download links is welcome; republishing installers requires separate permission, subject to applicable law and third-party licenses.
 
 ## Engineering Notes
 

@@ -4,7 +4,7 @@ Proprietary application terms: LICENSE.txt and PREVIEW-TERMS.txt.
 Third-party components retain their original licenses and copyrights.
 See electron/, java-runtime/, ui/, java-dependencies/ and java-sidecar-embedded/
 inside THIRD-PARTY-LICENSE-EVIDENCE.zip.
-inventory.json records collected evidence across all 440 component records
+inventory.json records collected evidence across all 443 component records
 (0 unresolved open_items).
 
 Java Runtime:

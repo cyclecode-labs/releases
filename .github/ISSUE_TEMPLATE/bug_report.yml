@@ -12,7 +12,7 @@ body:
     attributes:
       label: CycleCode Version
       description: What version or build of CycleCode are you running?
-      placeholder: e.g. 0.1.0-preview.1
+      placeholder: e.g. 0.1.0
     validations:
       required: true
   - type: input

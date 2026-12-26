@@ -13,9 +13,9 @@
 
 1. Open the official [Releases](https://github.com/cyclecode-labs/releases/releases) and read the build's requirements, release notes and known limitations.
 2. Download its Windows x64 setup executable from the attached application assets. Compare its SHA-256 checksum with the published value when provided.
-3. Run the installer and launch CycleCode. Read and explicitly accept the bundled license and preview terms, then configure your AI connection in the setup wizard.
+3. Run the installer and launch CycleCode. Read and explicitly accept the bundled license and distribution terms, then configure your AI connection in the setup wizard.
 
-Unsigned experimental builds are labeled accordingly. Windows may show an unknown-publisher or SmartScreen warning. A checksum checks file integrity; it does not verify the publisher. Review the release information before deciding whether to run an unsigned build.
+Unsigned builds are labeled accordingly. Windows may show an unknown-publisher or SmartScreen warning. A checksum checks file integrity; it does not verify the publisher. Review the release information before deciding whether to run an unsigned build.
 
 GitHub's automatically generated **Source code** archives contain this release repository, not an installable application. Use the application assets attached to the release. Portable packages, if offered, have separate instructions in their release notes.
 
@@ -43,13 +43,27 @@ If CycleCode does not find a tool you installed in an unusual place, add it with
 
 ## Updates
 
-Preview updates are manual:
+Updates are manual:
 
 1. Create and verify a [local backup](DATA-AND-PRIVACY.md#backups-and-restore). Back up source repositories separately. A newer version may change data in ways older versions cannot read.
 2. Download the newer application package from the official [Releases](https://github.com/cyclecode-labs/releases/releases).
 3. Follow that release's upgrade instructions. Preserve the backup if rollback may be needed; restore requires a compatible schema.
 
-**Settings → Updates** lets you check for releases, choose a channel and control scheduled checks. Preview.6 enables automatic checks by default in all builds while preserving saved preferences. A green icon beside the application logo opens a newer release in your browser. Download and installation remain manual; an announcement can appear before an installer is attached.
+**Settings → Updates** lets you check for releases, choose a channel and control scheduled checks. Automatic checks are on by default; your saved preference is kept. A green icon beside the application logo opens a newer release in your browser. Download and installation remain manual; an announcement can appear before an installer is attached.
+
+### Upgrading To 0.1.0
+
+Back up and verify your profile before upgrading. Back up your repositories separately. Released preview.6 through preview.13 profiles can upgrade directly. For preview.5 or earlier, open the profile in preview.6 first or start a new one.
+
+This release changes the stored data format, and older versions cannot open an upgraded profile. To go back, use your pre-upgrade backup.
+
+Before you run the installer:
+
+- Finish a merge that is in progress.
+- Let any automatic run finish. The update stops tasks that run in Semi-auto; choose **Semi-auto** again to go on. A result that is already developed is kept.
+- Close CycleCode.
+
+On the first start, CycleCode shows the changed distribution terms and asks you to accept them. If an intermediate preview.11 development build migrated your profile using the earlier schema 98, create a new profile and retain the old one for reference. [0.1.0 release notes](release-notes/0.1.0.md)
 
 ### Upgrading To Preview.13
 

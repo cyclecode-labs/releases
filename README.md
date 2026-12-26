@@ -10,13 +10,13 @@ This is the official release and feedback repository. Application source code is
 
 **Latest release: 0.1.0.** [Download CycleCode](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0) · [Release notes](release-notes/0.1.0.md) · [First project walkthrough](GETTING-STARTED.md)
 
-0.1.0 is the first release that is not a preview. It has Windows x64 builds. macOS files are not available yet and are planned for later; until then, the latest version for macOS is [0.1.0-preview.13](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0-preview.13). Read the [installation notes](INSTALL.md) before running a Windows build.
+0.1.0 is the first release that is not a preview. It has builds for Windows x64 and for macOS on Apple silicon and Intel. Check the [release assets](https://github.com/cyclecode-labs/releases/releases/tag/0.1.0) for available formats. Read the [installation notes](INSTALL.md) before running a Windows build.
 
 The Windows builds are unsigned. Windows shows an unknown-publisher warning when you start them. Compare your download with the release's `SHA256SUMS` file: this shows the file is intact, but it does not prove who published it. If Smart App Control or your organization's policy blocks unsigned applications, the build cannot be installed on that computer. Do not switch a protection off to run it.
 
 ### Try one small task
 
-1. **Choose a build.** Windows x64 offers an installer and a portable executable. On macOS, use 0.1.0-preview.13 for now and choose the DMG or ZIP marked `arm64` for Apple silicon. For Intel Macs, look for a file marked `mac-x64`.
+1. **Choose a build.** Windows x64 offers an installer and a portable executable. On macOS, choose the DMG or ZIP marked `arm64` for Apple silicon. For Intel Macs, look for a file marked `mac-x64`.
 2. **Connect one AI provider.** Use an account you already have. Provider charges may apply. Check the connection; roles without their own connection use it. Git and the build tools for your stack are separate prerequisites for implementation.
 3. **Create a practice project.** Choose **Create project** and a new folder. Try this brief on the **Idea** page:
 
